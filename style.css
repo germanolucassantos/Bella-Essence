@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: serif;
+}
+
+body {
+    background: #fff8f3;
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.header nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #000;
+}
+
+/* HERO */
+.hero {
+    background: url('https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg') center/cover no-repeat;
+    height: 450px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-text {
+    margin-left: 60px;
+    background: rgba(255, 235, 220, 0.9);
+    padding: 30px;
+    border-radius: 5px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+}
+
+.btn {
+    margin-top: 15px;
+    padding: 10px 25px;
+    background: #b86b4b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-outline {
+    margin-left: 10px;
+    padding: 10px 25px;
+    background: transparent;
+    border: 2px solid #b86b4b;
+    color: #b86b4b;
+    cursor: pointer;
+}
+
+.section {
+    display: flex;
+    padding: 60px 40px;
+    align-items: center;
+}
+
+.text-box {
+    flex: 1;
+    padding: 20px;
+}
+
+.img-box {
+    flex: 1;
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* IMAGENS DE SEÇÕES */
+.estilo-img {
+    background-image: url('https://images.pexels.com/photos/3993444/pexels-photo-3993444.jpeg');
+}
+
+.cor-img {
+    background-image: url('https://images.pexels.com/photos/3738331/pexels-photo-3738331.jpeg');
+}
+
+.tratamentos-img {
+    background-image: url('https://images.pexels.com/photos/3865780/pexels-photo-3865780.jpeg');
+}
+
+/* MESTRES */
+.mestres {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.cards {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding-bottom: 15px;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin-top: 10px;
+}
+
+/* CONTATO */
+.contato {
+    padding: 60px;
+    background: #fff;
+    text-align: center;
+}
+
+/* FOOTER */
+.footer {
+    padding: 20px;
+    text-align: center;
+    background: #e8e6e4;
+    margin-top: 30px;
+}
+
+/* RESPONSIVO */
+@media(max-width: 860px) {
+    .section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        margin: 0 20px;
+    }
+}
